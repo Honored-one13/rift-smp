@@ -142,7 +142,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "d48855362c2104ad3834ba116919df5ec28d343e2cd252d402c779fd0621a942"
+hash = "4c62fdda6759ebe68c74ae85141d0325438cb011ab6f2cddf0c11b2ae3e34c72"
 metafile = true
 
 [[files]]
@@ -227,5 +227,5 @@ metafile = true
 
 [[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
-hash = "66f519e301f0d24d43074f9889798fb62a19ce5b37e4be827525d7998f8884b1"
+hash = "6779a570710921108d142e01541a127a32fd1e1e64e0f461bb47819b8c44148b"
 preserve = true
