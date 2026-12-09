@@ -142,7 +142,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "c6af3de525fa9d115722ccf2930d05c2aa24cdc8215e5876ecb8467b56c3341e"
+hash = "ae6dfa88fc6b466daaa897c8aa21eeb7f8f48800047a56e996b1367acf069394"
 metafile = true
 
 [[files]]
@@ -251,23 +251,28 @@ hash = "2f4a81e51db63b7c2f3728089ba231a566e5a958833576912a8eecb4bb871e2b"
 preserve = true
 
 [[files]]
-file = "saves/Markhett/datapacks/rift_towers/pack.mcmeta"
+file = "saves/Markhett/datapacks/rift_city_towers/pack.mcmeta"
 hash = "a9014bc78565d7861ac5cdae004fc6e7a7de6430145e50d5b90f6189873541aa"
 preserve = true
 
 [[files]]
-file = "saves/Markhett/datapacks/rift_towers/data/rift_towers/function/build.mcfunction"
-hash = "4d1078209ccac16a053dec1a36f8c4f7edbd7d3d7b0bdcd28c5edc9c008219c2"
+file = "saves/Markhett/datapacks/rift_city_towers/data/minecraft/tags/function/load.json"
+hash = "03671b69fef8752510b3556ef3ff8148444ac62b6175b9086424575d158b4b88"
 preserve = true
 
 [[files]]
-file = "saves/Markhett/datapacks/rift_towers/data/rift_towers/function/load.mcfunction"
-hash = "14a38dd8cb709c91bba448be287a9faf22c5ad6e7abf2b1728f057f7e1d0280f"
+file = "saves/Markhett/datapacks/rift_city_towers/data/rift_city_towers/function/build.mcfunction"
+hash = "d978d228d15f4f255382100eaec46d25de8df7c1052a5d4b124e229245cd5a4e"
 preserve = true
 
 [[files]]
-file = "saves/Markhett/datapacks/rift_towers/data/minecraft/tags/function/load.json"
-hash = "c6dee590b6b46815ebf55f7a1ae4061541496e07cd70fcc7588cc4b20746e0a6"
+file = "saves/Markhett/datapacks/rift_city_towers/data/rift_city_towers/function/load.mcfunction"
+hash = "5c7250b1f756685c84dfd13a7eee8ee474b3c7d920fc5597d461cb23da865ac1"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_towers/data/rift_city_towers/function/prepare.mcfunction"
+hash = "4e420bb580562cba389774f3a0f93e00d8ada372e1a74c840e5cc13bf0711c49"
 preserve = true
 
 [[files]]
