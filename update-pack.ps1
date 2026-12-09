@@ -22,7 +22,7 @@ $Utf8 = New-Object System.Text.UTF8Encoding $false
 # Mod projects that live next to this folder and get built + shipped by this script.
 $ModProjects = @()
 # Folders whose files go into index.toml (besides mods/*.pw.toml).
-$IndexedDirs = @('config', 'resourcepacks', 'shaderpacks', 'defaultconfigs', 'kubejs')
+$IndexedDirs = @('config', 'resourcepacks', 'shaderpacks', 'defaultconfigs', 'kubejs', 'saves')
 
 function Write-Step([string]$Text) { Write-Host "`n== $Text" -ForegroundColor Magenta }
 
