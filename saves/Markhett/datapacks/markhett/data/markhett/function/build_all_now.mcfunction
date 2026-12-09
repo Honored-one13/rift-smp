@@ -1,0 +1,49 @@
+# Builds everything in one tick (needs maxCommandChainLength raised and all chunks loaded).
+# Run with: /execute positioned <X0> <G> <Z0> run function markhett:build_all_now
+gamerule maxCommandChainLength 10000000
+gamerule doFireTick false
+function markhett:structure/site
+function markhett:structure/o1
+function markhett:structure/o2
+function markhett:structure/o3
+function markhett:structure/c3
+function markhett:structure/c2
+function markhett:structure/c1
+function markhett:structure/u2
+function markhett:structure/u3
+function markhett:structure/u4
+function markhett:structure/r1
+function markhett:structure/r2
+function markhett:structure/r3
+function markhett:structure/r4
+function markhett:structure/r5
+function markhett:structure/lamps
+function markhett:structure/furniture
+function markhett:structure/g1
+function markhett:structure/g2
+function markhett:structure/g3
+function markhett:structure/v1
+function markhett:structure/v2
+function markhett:structure/s1
+function markhett:structure/u1
+function markhett:structure/k1
+function markhett:structure/h1
+function markhett:structure/a1
+function markhett:structure/w1
+function markhett:structure/w2
+function markhett:structure/y1
+function markhett:structure/l1
+function markhett:structure/f0
+function markhett:structure/f1
+function markhett:structure/f2
+function markhett:structure/k2
+function markhett:structure/d1
+function markhett:structure/q1
+function markhett:structure/q2
+function markhett:structure/q3
+function markhett:structure/q4
+function markhett:structure/q5
+function markhett:structure/q6
+function markhett:structure/q7
+function markhett:structure/q8
+function markhett:structure/overgrowth
