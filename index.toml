@@ -46,6 +46,11 @@ hash = "c01ac601108dfffe1f7e15196f4b8d38877c6f3989907a535d27dd18470e53f6"
 metafile = true
 
 [[files]]
+file = "mods/createbigcannons.pw.toml"
+hash = "9ce21cd6e7d06fb9b84ef077e00249b10b6714a52c27a41d925ce863391b9e03"
+metafile = true
+
+[[files]]
 file = "mods/cristellib.pw.toml"
 hash = "e96619b600ed9115e418d6de3f08d36ac4f15051306108877016e92471a3af66"
 metafile = true
@@ -142,7 +147,12 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "76aa3655fe502b95ddcb6ee0e23b5602665817eb65f2e8c2185d3db33e1a4624"
+hash = "12bdf1b5f98ff878f98b192a83c3b8196ffe58976295ae0f9ced08fa0a6c6906"
+metafile = true
+
+[[files]]
+file = "mods/rpl.pw.toml"
+hash = "a2342668996918c06637b9f10a21c6ca5bdc56af118768105c0cf23adb12ad6d"
 metafile = true
 
 [[files]]
@@ -473,6 +483,181 @@ preserve = true
 [[files]]
 file = "saves/Markhett/datapacks/rift_city_towers/data/rift_city_towers/function/prepare.mcfunction"
 hash = "4e420bb580562cba389774f3a0f93e00d8ada372e1a74c840e5cc13bf0711c49"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/pack.mcmeta"
+hash = "925acfecccd32045848d64f2f96d7355dfd0a46bfa45ce12d1d8f5a611a5bc35"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/minecraft/tags/function/load.json"
+hash = "53e0a728982acf0abc6ede3031614282d36a170ac21a6ff4ec90e28a636d15b3"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/minecraft/tags/function/tick.json"
+hash = "10438bb062322b86bbfe22a9e3fb1404ea8645b679e13744f0f5c4cbf7235b45"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/build.mcfunction"
+hash = "4b700c9dbbdd2a63a2f9d0193bbd2adeaf18b67c1f2a776a56066cebff34d287"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/check_n.mcfunction"
+hash = "82f72e54387f22f1cc21d64345a562850045eb99aac8fc45704e57fd2734754b"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/check_s.mcfunction"
+hash = "6c8fbcc209ea38984b2b53bee50df48e4a6ab380e33f41bfd993338a46b04296"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/load.mcfunction"
+hash = "c56430551626868e3ee7f94b4dec11fa01d79d62fecb6a22cbe5339c9257b968"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_n.mcfunction"
+hash = "96843d5b7b30b4287cac8f8e6c3f60ce237016007a95abca0f120591e9fef96d"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_n_0.mcfunction"
+hash = "510cfad7cb897e85cfd1cd0de47aa6a57719633fc1eef1c544703336dacfb0e6"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_n_1.mcfunction"
+hash = "e6b15399b15b950bb05f9f222d5d9c56554959090954073c21105381cf1af0aa"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_n_2.mcfunction"
+hash = "a3cfbf2437cb57ed407f027d0ad8c71876516fdd37edc4b62f66fc1a95492e93"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_n_3.mcfunction"
+hash = "1ab82acf1aebcac7fa8b7e5fe5c3ea64f95b04017ae5aa21d9dfea1e86c3e7e2"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_n_4.mcfunction"
+hash = "8f9bd4999153fb203a4620aae778eb833ccc505aecf1fc645d7dbb0ea436eaa9"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_n_5.mcfunction"
+hash = "3a539417954163e11fd03d2eabc8dd899e97cb50b82f6e2afeffa306ec3dff05"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_s.mcfunction"
+hash = "01484dbd895a512243fbd7535afd4f07f96f7f46ecd92f6209ac1e6f6a89f509"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_s_0.mcfunction"
+hash = "dc62c111d01218f283b90877b0bc7f293ff9a305d70084a7ea2fa25e2f62d1b8"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_s_1.mcfunction"
+hash = "584d4ab35cae0c19beb5a7f06b5ab8074ea978eb01c271bd75b2472b883945e4"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_s_2.mcfunction"
+hash = "d381ff5c1957e5c5751b3418618075179a6fa33411f36ca9a6c29aa78c18cb17"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_s_3.mcfunction"
+hash = "632f5254d5e8cfb1c3f3c260ab5f2dbc582bfb9841bd3e13e2721d0abc77e1ed"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_s_4.mcfunction"
+hash = "88efa93dbbd65c1f39233c520449e176a9925bad966de10baac60de550659ef1"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/lower_s_5.mcfunction"
+hash = "bfe5bc3644c8e58bceca8c8bb5ccc882edef5940f54328c5ce5fb25ef2482d3c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/prepare.mcfunction"
+hash = "3847d7dc5b8b4ac7183280e16059afb8cee883ea4bbfcbee27db1ecae44833b1"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/raise_n.mcfunction"
+hash = "75faf5cdc1e44443cbc442db8e889a9b1c2764265abe53a60ed084cb53eda851"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/raise_n_1.mcfunction"
+hash = "4b106f5200ad1381a908d26e635276a976c6b28c4089980def47327f828acc11"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/raise_n_2.mcfunction"
+hash = "ed4cce7482d8405913e82031d8097b4b5ff0bc48443d2eb4e5fab176a3cb8dde"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/raise_n_3.mcfunction"
+hash = "bc0753c031c2b76813e28852fdc631dfc1677f25e5c84e9e3b5220d0e625757e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/raise_n_4.mcfunction"
+hash = "f6d331bf314ea0759407a9254370d8469d9f0155d758612e879552ac0c166ee8"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/raise_n_5.mcfunction"
+hash = "8a872911545822f8a21e67b8d370644074636e08791e1f3d2ff006f3e0d9eaf5"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/raise_s.mcfunction"
+hash = "1b4f51a60c3dc836588c6ce9025e5fbdff40ef040b1ea617266953b65faa46f5"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/raise_s_1.mcfunction"
+hash = "5d5be122079ea7c441f9a0e4dd0415741247464cb99d8ac7868ebcf558ca9ac4"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/raise_s_2.mcfunction"
+hash = "f3431dd4ddd7212353c7e69ed8e83f219041fa424ad1000145d9f6809ad52531"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/raise_s_3.mcfunction"
+hash = "8ca6c5faa52f09cb2f9ab6f1390473207bfaece211d19dffbe1feb44190919ae"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/raise_s_4.mcfunction"
+hash = "d5720407c8dcad353ca82f5f64a545fa2d2ed0d336dfefd5e7501f85f1f9958b"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/raise_s_5.mcfunction"
+hash = "d66af994785bf2f7e85cec0cfea2f1614eb030e8bed0219793bbd290995c499d"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/tick.mcfunction"
+hash = "9f1e43efdcea85bf5abec80bae2a380a15896b444903493d08801ccff0e5e403"
 preserve = true
 
 [[files]]
