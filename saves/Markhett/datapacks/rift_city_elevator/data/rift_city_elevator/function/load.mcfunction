@@ -1,3 +1,3 @@
-# builds once, the first time the world loads with this pack (after the towers)
+# replaced by rift_city_lift (the elevator moved to the north tower)
 scoreboard objectives add rift_city_elevator dummy
-execute unless score #built rift_city_elevator matches 1 run schedule function rift_city_elevator:prepare 300t
+scoreboard players set #built rift_city_elevator 1

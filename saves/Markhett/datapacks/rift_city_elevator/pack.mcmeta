@@ -1,6 +1,6 @@
 {
   "pack": {
     "pack_format": 48,
-    "description": "Rift SMP: hidden Create elevator in the south tower (needs Create)"
+    "description": "Rift SMP: replaced by rift_city_lift (does nothing)"
   }
 }
