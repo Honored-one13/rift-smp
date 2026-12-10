@@ -1,0 +1,25 @@
+setblock 118 28 61 brick_stairs[facing=south,half=top]
+setblock 119 28 61 brick_stairs[facing=south,half=top]
+setblock 120 28 61 brick_stairs[facing=south,half=top]
+setblock 121 28 61 brick_stairs[facing=south,half=top]
+setblock 122 28 61 brick_stairs[facing=south,half=top]
+setblock 118 29 61 stone_bricks
+setblock 119 29 61 bricks
+setblock 120 29 61 bricks
+setblock 121 29 61 bricks
+setblock 122 29 61 stone_bricks
+setblock 118 30 61 stripped_spruce_log[axis=z]
+setblock 119 30 61 spruce_planks
+setblock 120 30 61 spruce_planks
+setblock 121 30 61 spruce_planks
+setblock 122 30 61 stripped_spruce_log[axis=z]
+setblock 118 31 61 spruce_planks
+setblock 119 31 61 spruce_planks
+setblock 120 31 61 spruce_planks
+setblock 121 31 61 spruce_planks
+setblock 122 31 61 spruce_planks
+setblock 118 32 61 spruce_fence
+setblock 122 32 61 spruce_fence
+setblock 118 33 61 lantern[hanging=false]
+setblock 122 33 61 lantern[hanging=false]
+playsound minecraft:block.piston.extend block @a 120 31 61 3 0.7
