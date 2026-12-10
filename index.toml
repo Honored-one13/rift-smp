@@ -142,7 +142,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "1f7d750b2a58ab2e62b50d1834206fa642ecdec2cb541b60f6dca46fe7f3dde5"
+hash = "05b34d67c4f8c45cb4aa9cafeb3f76654563586911f7b7b103e977fab5fd84c1"
 metafile = true
 
 [[files]]
@@ -227,7 +227,7 @@ metafile = true
 
 [[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
-hash = "66f519e301f0d24d43074f9889798fb62a19ce5b37e4be827525d7998f8884b1"
+hash = "6779a570710921108d142e01541a127a32fd1e1e64e0f461bb47819b8c44148b"
 preserve = true
 
 [[files]]
@@ -241,562 +241,562 @@ hash = "661e7535de624a91cc54ee6c27bab0e30ca52a10b4c620b0e1fe36eb25493929"
 preserve = true
 
 [[files]]
+file = "saves/Markhett/DIM-1/data/raids.dat"
+hash = "f902510c3e7a8d064015909dc155e0f80aee18b7b62306a8eaf0782fe7a73982"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/poi/r.0.0.mca"
+hash = "2f4a81e51db63b7c2f3728089ba231a566e5a958833576912a8eecb4bb871e2b"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_lift/pack.mcmeta"
+hash = "31db659ea2e1d040068193d6de4475674be7559546df0778184271d1774bb805"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_lift/data/rift_city_lift/function/build.mcfunction"
+hash = "11f34e61fe3d5463c55dae7f66928f08a7de316f409e0c6c76d0afcfbfdc41a9"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_lift/data/rift_city_lift/function/load.mcfunction"
+hash = "a2e8c33bbe5b0d2855345e3e78b3b74fc7f0ad33d487610eb364baefcd99232c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_lift/data/rift_city_lift/function/prepare.mcfunction"
+hash = "760dd6ed44295cd8247f24f844bbd190d74713cc19b87073e65caf374ada5146"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_lift/data/rift_city_lift/function/release.mcfunction"
+hash = "b2a4fc878ceef04a7fd0ab6c0ba9dc5c42406577b0a63d95f581884078cf366a"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_lift/data/minecraft/tags/function/load.json"
+hash = "df61a84fce1ff1eaea9662fbbe3686994fcb78269f689e3078a0024a90c576b0"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_elevator/pack.mcmeta"
+hash = "acd358a8e76ac748073a5572ec081c4b455ae22d574ba3ba5ad3d7d47c5bbcdc"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_elevator/data/minecraft/tags/function/load.json"
+hash = "e9b00dd85d5e4de339fec038db951d3c92c95388e45e94b037a91b75a8c8680a"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_elevator/data/rift_city_elevator/function/load.mcfunction"
+hash = "99b1d86a62b55319c165ca9568153217dc8c7ce65337b8ef4272ca3f2f73d4ee"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_towers/pack.mcmeta"
+hash = "a9014bc78565d7861ac5cdae004fc6e7a7de6430145e50d5b90f6189873541aa"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_towers/data/minecraft/tags/function/load.json"
+hash = "03671b69fef8752510b3556ef3ff8148444ac62b6175b9086424575d158b4b88"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_towers/data/rift_city_towers/function/build.mcfunction"
+hash = "d978d228d15f4f255382100eaec46d25de8df7c1052a5d4b124e229245cd5a4e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_towers/data/rift_city_towers/function/load.mcfunction"
+hash = "5c7250b1f756685c84dfd13a7eee8ee474b3c7d920fc5597d461cb23da865ac1"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_towers/data/rift_city_towers/function/prepare.mcfunction"
+hash = "4e420bb580562cba389774f3a0f93e00d8ada372e1a74c840e5cc13bf0711c49"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/pack.mcmeta"
+hash = "ee04439f8a0434b6692c2ed223f62e7db1ea81775ab55f97727be5dfe779c56b"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/build_all_now.mcfunction"
+hash = "5f043331f97c2538f3bcf07ecece97ded1c507156a155c45229599a42efb4b68"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/finish.mcfunction"
+hash = "5096246f9d166bfbe70ea3b9632dbcbd60ff2118e7ce96493b14a99f867ffbdb"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/start.mcfunction"
+hash = "980163ffeb4823283e14bc5b356666a69f1ce2fe3dc656f6e55879fea83f64dd"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/a1.mcfunction"
+hash = "8c9fc36425c9c4165ac0de006ba0df4a36707fad5408c9a94f47031e323def17"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/c1.mcfunction"
+hash = "85c0d2510811b2afd0942e5a715379000edf40b172dde2856914311e5d06e585"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/c2.mcfunction"
+hash = "69b29ec57a527efdd164adc03da2b8af25d3a3bce9aaacf86fcda0e0ae1fe93e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/c3.mcfunction"
+hash = "7d528a5fcff54c4d4fb1a261e981de984cc14dc094e17ca132eb9fb57c6903a5"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/d1.mcfunction"
+hash = "8abf7b020b8e22c741ffc4eec7475adeb96bdfd55adb910f9c4941960b069a26"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/f0.mcfunction"
+hash = "36eae4c8946ef052ce8e79fac95978ebfeb57ea7466e662f7a3bb0c3797d93d9"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/f1.mcfunction"
+hash = "4e5ce13e6aedaf9ae54995a8ab9a0633490a58d248cfdf8e49ee1539747b2622"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/f2.mcfunction"
+hash = "0d42fa65dfe1a8d3825f4deaa8605a45d0a82f3d18559a55b72e308a08d0e05d"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/furniture.mcfunction"
+hash = "2ea4371fd06247bc9a0e51cf885db3436a893a2aeea2c326030df238dc84fcb7"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/g1.mcfunction"
+hash = "dfdf412171db32d14ab51da068a0774f38721ad288a57e01d2439c8a4190499e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/g2.mcfunction"
+hash = "c75f49674b0460dd4f3ed87e71ff5da8554c4838d54be92624a2e10427339fa7"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/g3.mcfunction"
+hash = "2ea0314ae0450f7c0816cb1bbfbaa3374ab6ea7c8d902145075d6f1dbb6563c6"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/h1.mcfunction"
+hash = "f20ce26248c3d043775afb9102f4396c7801f0345b59c2111dc83d4220b8b042"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/k1.mcfunction"
+hash = "5ff6b471584e0ccb53263aa51da67214433e255e252bf6eecb39162ea6908dfa"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/k2.mcfunction"
+hash = "68594d8b75c3699c036a0b9b9dc877435fa2aa9d76e2fdddd17a85886e8cf17c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/l1.mcfunction"
+hash = "f8f0f498cac10ef7ed74a3119ab4d8ec9b41d4858cb584d373f1560fff5c0741"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/lamps.mcfunction"
+hash = "a08f0e9b90feb939083193dfee4424ced7dd2cf12668d0bc7f395aa87ecaefa0"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/o1.mcfunction"
+hash = "5b3a0e7c33488b4c75a508348f17d3679e489a5ad7d532bd52bcba0bce1c9f36"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/o2.mcfunction"
+hash = "82c34ce310bea9987d3aa51e6da093d43cc57a1bd1a2f2272b55cd4ce0765f82"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/o3.mcfunction"
+hash = "c570affc188a44e4976d07ce7fcbb26524cb0385495726a609fd824e2e6c3ed8"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/overgrowth.mcfunction"
+hash = "8d0dc3b1c7526d932342fa567f200f1b38afad800c66471a003d7344c4ea32dd"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q1.mcfunction"
+hash = "034f45993b6ef9e514b0ecc7eee6aa067c375a5be5e54f7f5ac8bd6a4dc7532b"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q2.mcfunction"
+hash = "6345120b87fc8a5cacfd8ca557437e6eb9c0d55745d8b6fe3d7ab6686da9a035"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q3.mcfunction"
+hash = "94f24db97c6a6f97f2e8fa09ff28dc662c4a9e5d848924aa428cde3f599b732d"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q4.mcfunction"
+hash = "c65da773a78ae6bda3713ed8497e3e17ab2fccf09aa8e1f307830d957d725fef"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q5.mcfunction"
+hash = "686ec73b6c37b8cb22abef24130d99a2e542c563e327047f961cf7051c07ff2e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q6.mcfunction"
+hash = "16052e01c71db46c5b66e2e8ed931e5ef0be0f3f376b3cf356669488ed892d82"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q7.mcfunction"
+hash = "89d7a9b214999a24fbb006ddb6d2085ff046833da1595eeac24c56101b82812c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q8.mcfunction"
+hash = "ad400e2bf656464caec3f846be1bdb108946dfe230674dfa12c7b5f2193b3eda"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/r1.mcfunction"
+hash = "a87c7b291d61584241d55b573f25e6de1c6526e1a0929d2de5d617b75bd5ee1c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/r2.mcfunction"
+hash = "a1d143a492adccf896eebdcf8cbb4243a050ef850f74191c401ddade0c824ccd"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/r3.mcfunction"
+hash = "ff50a3eaff5642db627b62a9012157f7a234ed217ef0b42ec002c916bd66d3ff"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/r4.mcfunction"
+hash = "1f14ced2cb416075d082f6508bc8d34f314b069131c10d2710f20b38d89adfa2"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/r5.mcfunction"
+hash = "d5e8c1055f2327d9b88724db2450d12f5e92c733b94fb724cbb3849aa90ff5a3"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/s1.mcfunction"
+hash = "065d1de5d676cb1dd1b9ca5e1a589becf6a741b9339ff8a0577f30f86d81e023"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/site.mcfunction"
+hash = "00ef915966c8e9b60fc0da74117b67c7e7835298790ae9e226094e6f5f4e5a31"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/u1.mcfunction"
+hash = "7844a648345052f3ae44b0fcb51de2bf749bbfbdc5f8812a6cb8e762b27cf0de"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/u2.mcfunction"
+hash = "b6d4916ace32c6aeff95d2c92fdb202371598ebb215d1c62e6aa78d7f0dd3bdc"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/u3.mcfunction"
+hash = "3bce2adbfde46842a79d0e7b0b224468ac1831993985d231b838dc01127bf29e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/u4.mcfunction"
+hash = "76fcfeec0eebfe5f47b5cb3ea2f6888ac66e6d59be82533e8fe0e45f4a39d55a"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/v1.mcfunction"
+hash = "6bffa144c7af94c43e236883556b35f87c04e812b5036e1875f368a22426c0d9"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/v2.mcfunction"
+hash = "992d03c6a0df34defb32cc681ced5ac9e5ba66e00cda09fd0883e06d18187712"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/w1.mcfunction"
+hash = "fa01ab31a26bad9156bd09e2dac337e25e8bb2db3d6af836f3254c2cab81ee93"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/w2.mcfunction"
+hash = "4e4083e879c8e172d3fbafce9eec7b9cee54c97d26bd601b107392d27cd165c4"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/y1.mcfunction"
+hash = "a5bace2f9066de7ec91148c47352f9a8f295efd87388f9e600b1bbc176c7edf0"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s00.mcfunction"
+hash = "52c61001ddb8750ed11f29e03617f0772bdfae78a4467c6f3755dba0bb38ae6d"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s01.mcfunction"
+hash = "2a44e9009231a5ae9ffa2eaef3b6b987e62e1cdad4a9531e0b0500f091dc9020"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s02.mcfunction"
+hash = "b32615dfa585d9b4707c5df337a3266c3caf88156da4da6df3639034bd764d35"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s03.mcfunction"
+hash = "0b88601328bd96490c57d72cb4efa1b9820e1f72008d7e67139abfafe0310954"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s04.mcfunction"
+hash = "41011412262af3095bd280de006e23a9acd7a1e40f532d0e94057c99c10ce06e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s05.mcfunction"
+hash = "d295c2e71752496f676f4c939f52bd8431b8fc1f468260f7eb9ec6dc4e96518b"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s06.mcfunction"
+hash = "274c95148add4c96d29e89dd51542695f13566fb7997e56d26b8fe22238e9df0"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s07.mcfunction"
+hash = "f2b2596ee07061a065392a0a4faa8781c8c25e8dfb14ecb8f56a91fe38e474e1"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s08.mcfunction"
+hash = "57e5e9762c49d9db8785edc7ae6f9caf60d5fac7450cb568edd533e114df3034"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s09.mcfunction"
+hash = "7974c5ca01e65a541aadeadc691189aaab07829418e9288bc29bb41ff6776e19"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s10.mcfunction"
+hash = "1d30c6c5f965cc529a9c54e3ecd2f6e7b84ba67290e2af3f50e01e2c32ee8e3c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s11.mcfunction"
+hash = "426a20071e4f8d412c6db4c8edf2d5f6c8985150d76830059ad4e5c9f1b1f2b4"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s12.mcfunction"
+hash = "2d6e9ae5dd04efb383bdef38342b3299079b651eccaffa7af19c395218c8d8c5"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s13.mcfunction"
+hash = "04bfa2b329c3a0034d8b17e277dacc757c410e5628b25f577ee36fbbba4e1b13"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s14.mcfunction"
+hash = "b2563cd26af8a9cfa951a6c96c144686631ae6d30aaf0764f6d8d8f36c47431c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s15.mcfunction"
+hash = "63e9870bf5787e717e7c4a8226966bd2ed3abfdd28db78c2c15338a52ad2fc35"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s16.mcfunction"
+hash = "5d73ae71d9f20080311242ec6ee4470fae08e010f452652e5c0be7cbfcd9af15"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s17.mcfunction"
+hash = "33f13a3ca220ec587816afdb9dea0082eb11174faee6b4ad67dd1f14aa4bae00"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s18.mcfunction"
+hash = "a540978d938fbc421f91cd59e8f6651beae63433a852679ea7509d39cca46c22"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s19.mcfunction"
+hash = "3fa7206dbc8dfa9ce6c8c228c1b288cb9c76aa3bdee6b06efa6c7a638de89a94"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s20.mcfunction"
+hash = "4119927a6ffa486fde0aff9817c6cd0b37d813595db2f0247ee1c02c7f34d8e4"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s21.mcfunction"
+hash = "814064bf11e99a4074020894e151d157e13da635381e2f512ce00099ffd24594"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s22.mcfunction"
+hash = "7afcc992f8961df86e48944d8a21721da3dc382e86d68d36f442c1e491ad5dd9"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s23.mcfunction"
+hash = "25f4e586f9ed738ba7ab1b872a8566dee756bd4d0be55c93d36b84edad8b1a6b"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s24.mcfunction"
+hash = "c62aad1aa104b88c995dfeacd8614ff83ae71bb7ec65247448b9898a6da48010"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s25.mcfunction"
+hash = "790d88996ad9188e5a67f913101fd66eb3ca28d6f331bd1468f330ebb482d4f4"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s26.mcfunction"
+hash = "f9a03ffd482e588b5d530cfd6e6cd92d95d5515c526469804188e242e01f01ff"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s27.mcfunction"
+hash = "a94a65e1fb138fb74f0f13c712d79c4b23fdac7b22961c976a50d94e1b1d1c3a"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s28.mcfunction"
+hash = "4384a6326e1bf9f9c63c1c45c3c750faa56191ef1e10bf75b0107493b0de4185"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s29.mcfunction"
+hash = "f768d7a7fe895de99562ad19628d490cd7a453d193e9ff8a5cc9330b8a35ac25"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s30.mcfunction"
+hash = "c2849a659b2ef05a34af537769d274d53855d51de628ea98811447fbf38183db"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s31.mcfunction"
+hash = "f8f7e41c78183cd5fb9ff8753c088c6d5b9434804e0600becd78378614e46e0a"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s32.mcfunction"
+hash = "6c7e74af6a1e12e7176dbed460cf243382235b0b6bc4fcf7a55a7335a6a8df20"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s33.mcfunction"
+hash = "1d4d7a2e60fefb4701969d415deef0c5b9350fdbe6d05f431ac426924ca606c9"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s34.mcfunction"
+hash = "881fb26ebef3dbbbb0eaee65e4838940de5fa5cf7ea5c24952b871bbf7e237a4"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s35.mcfunction"
+hash = "e8fa39cda6ef9909101ec42df23421cfae12772077d1ccd237818120748193eb"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s36.mcfunction"
+hash = "bd54d9822894c49de9a85061e8e49a2c39d8e563fe30763710bc74be6b1cbe2a"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s37.mcfunction"
+hash = "9eacab35fae1e06c8e96f1343b47e6159305fd68956ac45c9b220b34c130c890"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s38.mcfunction"
+hash = "0458fc4d00a1056848dc92532f9f16de0a51e329a414051b4597aea6b55cb9ca"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s39.mcfunction"
+hash = "aa7201aacfa74140f615e5776c158baeb67376fb590e68b3a0f22bc02e011ff4"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s40.mcfunction"
+hash = "3cdfd6b48a3b7c7f3ed76f75aacfa44b2234f1ea1e51643e79b50ac3605ad627"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s41.mcfunction"
+hash = "b41974b930df4bcef950299406da649a6f3b159c09d9dd3542f1b69ffd9c4e7f"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s42.mcfunction"
+hash = "fef6bb1879d886751d53686d18d175827eb6b903bad4ea575b63ae1e4da3c339"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s43.mcfunction"
+hash = "7ac8f481ec7a0b5b8d19641de5d86d19a98232cb1a1bf64c7ca668652b741e0c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s44.mcfunction"
+hash = "4b81380d1bf4b5c9c96a43c1c67cf20d82aa63a95f23a3c343dba666da810599"
+preserve = true
+
+[[files]]
 file = "saves/Markhett/data/chunks.dat"
 hash = "7929cf0b046addefca5091025d539a02c1d3c8bf266905d35412caa5156ac8bf"
 preserve = true
 
 [[files]]
 file = "saves/Markhett/data/raids.dat"
-hash = "f902510c3e7a8d064015909dc155e0f80aee18b7b62306a8eaf0782fe7a73982"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/pack.mcmeta"
-hash = "0091b56c1865b0f23760f12b3e320a2bea9c3d9de277cb79de85e35725b4f726"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/build_all_now.mcfunction"
-hash = "37fbab21509d653f58232f6a1d8a49ca0d04fdf78b287d7e60e562835dfa6f6a"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/finish.mcfunction"
-hash = "040231733e3036dd59c8eccda5159bbf255122d6be0f0ee8f094925fee997502"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/start.mcfunction"
-hash = "aad18666b832e2326b162415797051da20432ddb31ecc534013719a9312e2114"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s00.mcfunction"
-hash = "2bdbd48830f06c0a963d3925aac4f22e94bbd7a06c6f7621a61fa341116350ed"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s01.mcfunction"
-hash = "0817a83f74d1f7647c5f36f19b7f091dd23dbf8545f329b678b7e1ec920ed187"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s02.mcfunction"
-hash = "d5c4024773e1fd6b74bdac5fcca92ad139cfa1eeca08ff89140d02dfb5393a03"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s03.mcfunction"
-hash = "9081ff22371dddb5e88ec8e62128111eaff09f0f6504d77d901cb97461d5eb57"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s04.mcfunction"
-hash = "f6c9a1a17de921acd21784d611eeb884e3c06861b88ab0c9ab5bbc1b3f3de105"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s05.mcfunction"
-hash = "75f03ac8ab9ef85f38bf236b2c1d97f0634a811198d6b2a54063e6bf0936d9fa"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s06.mcfunction"
-hash = "c1f51f9aa8e6e91dab251117a49781ec242edb5318f0d6ca77000b32b7677528"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s07.mcfunction"
-hash = "9a14d7790d05cd2d7f19129d28ea4047d5a2c02e171d54b054de702625c129c6"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s08.mcfunction"
-hash = "7149c33c1ac07b67389999fe5b9a49c45634c018dabe643621afb3600032f382"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s09.mcfunction"
-hash = "1c717db6106ad21ca82b287b281b3d176188cc696cd3ad46df76fa7481a85dac"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s10.mcfunction"
-hash = "27da4069860174a084d9e81baffc51ffcde0926e0ea7a7c0f6a0891464ed6262"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s11.mcfunction"
-hash = "e15fb9b095b24f2e7a88263706d84a963d0c83703da51f5a34bdfdb065f80314"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s12.mcfunction"
-hash = "2d50a893b8f844ebb27e9f4625de31a863007ce1a23f459e5a146100593f4f51"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s13.mcfunction"
-hash = "56d8bd0bf3ab60afb9e5b51a6e2ae2b47e3ef2d2288e387be951983f63c51466"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s14.mcfunction"
-hash = "c754434b74a54879f630fb655b31447339ffdcf01df109385beba0f732701359"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s15.mcfunction"
-hash = "e10ec75acd7fa9e3c7a73d728c7a27fa4d14d3c1b6855f17edbdb72af22b1b9f"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s16.mcfunction"
-hash = "12311a40533672ad357023e776211ac7f917ae74d2e7508b11c910d69cd42cc4"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s17.mcfunction"
-hash = "31d6838f70461a98a3940743b53b226cf884f30499a94e92aeb73388ca6698e3"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s18.mcfunction"
-hash = "bd05d8b01d579fb57982b635817dd92a02971012d888bbd45e41372fed4522ea"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s19.mcfunction"
-hash = "51798bc7bac545821737b138b09ff77245e61f464ee795990d0e19df09c86e35"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s20.mcfunction"
-hash = "70db917bd86e1129633791914cecaa04cc553a795d2709f5ed57e1a8cb699dda"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s21.mcfunction"
-hash = "730351de2d6bfa4ee17a590167a0b5aa4ff27733e43bb6ad07afc98bfc301f2b"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s22.mcfunction"
-hash = "41f4c9fa0a91cc706837a0bf69e9981347ba29c9a65521d9c1d1a202c3db105a"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s23.mcfunction"
-hash = "7618484137efd1241fbbc726883ee8e72c945287bb7c636d10b03697b3e135de"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s24.mcfunction"
-hash = "d7b5f54d592954f1d1b45b6b8f354a3db84ce3d74477bcc65d4eff8b1fc9c639"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s25.mcfunction"
-hash = "f315ba217448bc328038ed405f52e25c7dd467e043dc60f3ba08b615718b28f4"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s26.mcfunction"
-hash = "f3508ae3de0bfc37451124830d909b01ff2ecfbf1fea4910bf68bdf3ade5d272"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s27.mcfunction"
-hash = "7a1c68261e2c8d633ec9aa7bb596abe42f8060938ad02b95693775f93140d8b5"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s28.mcfunction"
-hash = "a2831785282418d7c39df409e74105a1a546634c4d2d89c17553feafc9397325"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s29.mcfunction"
-hash = "ae91257471edc5354183011ea568ab44ce00fed288b122236c277d7cf9de8266"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s30.mcfunction"
-hash = "1f00da411c40ae58d54381549a9b36cd4c2c120e3b4b9b3d0a8d98a03760cd9d"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s31.mcfunction"
-hash = "c9446c6d4176959519384ec56b28ebdf7e220372b60b55bc9e6276e440fd87f6"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s32.mcfunction"
-hash = "f9e429c57f8c44a6490e55358b2922fb6fdc0afab2300a7ccbdcc250b199733a"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s33.mcfunction"
-hash = "ddb667dcd9042e80a71e2ee3b9a908299065e9a197a9b7ee28409174e44ca0a4"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s34.mcfunction"
-hash = "405ef1f8799d81519d4d1caa5968adbc30fd0c8a844656d54de33b78e8023612"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s35.mcfunction"
-hash = "3f29406fb2facc3bddca8025d8473cc08742f6bc3e32a259de00bc76405fe5d2"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s36.mcfunction"
-hash = "1c679b4f41f4ddbf8d0bc58e2729837738f0434c3eaf2b75ae01216f2905e478"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s37.mcfunction"
-hash = "3c6fd3f9a2d671b01352b3cfef463bd845eb076529f2fd1b0985ccaaa3166250"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s38.mcfunction"
-hash = "d9f8b3c8f0e40a2e15688fc64312ecc74e1b6c7f80dfc3b77b47db5bf1e04bf3"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s39.mcfunction"
-hash = "ce4f2f0f81f374a0c2f6f4baee57a1c76742715ec7a7d9dd1968a3ee922f3b07"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s40.mcfunction"
-hash = "a534ec5989a7905c754263bae1f4cc1aa54d5599d9d6ebb6c5968c188c7222b1"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s41.mcfunction"
-hash = "d1763e6112b3126bda0a7c4b2dfba8d284767afe0c60f6652c056dab4d79b5da"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s42.mcfunction"
-hash = "3475a6eb3bb19810c125731a9d8e5f8f6246b738ee453250f30ba3be21fd3e65"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s43.mcfunction"
-hash = "7d813a27bd103b383584ad24879533692bdaec6d7ed85b1c4a868a0a1c0c3729"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/step/s44.mcfunction"
-hash = "ad7ae1508d6904dd1a9295a63282872c55b24367b9f54bc3950971451963d1fb"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/a1.mcfunction"
-hash = "59ac30f492cfa771c111395fb61d3b96bedc4e110d60e32a30eb6f323e5a7810"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/c1.mcfunction"
-hash = "ee5bd4ba5c70b6a01759c12cbd8c77739c8cac047012535b1e44cfb941eab1b1"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/c2.mcfunction"
-hash = "a5c9e59c174196e74eea42cfd1285be16a490e6fe3bb2cda95d0100e9471c13c"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/c3.mcfunction"
-hash = "aaaec23df9d12badb3a16f9886e13f9655cf03ba4802edca786bc328fe107fb8"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/d1.mcfunction"
-hash = "ba00a77b47206bbafbdedbcb5f377dd7cba9017a5d5f675198c3d8bac5d6dc47"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/f0.mcfunction"
-hash = "c277175154a870b342c31be70f5558bd592f2793a28015265243ce3eed654c25"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/f1.mcfunction"
-hash = "e48f7472360e65658973e78ccf525f9d65c3a9bd73840da006999c0fb7a1aa12"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/f2.mcfunction"
-hash = "91e5c107083d8cba01abdd8665066d2c50a903354eb3c0ffe0b5ccbb83f2ba08"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/furniture.mcfunction"
-hash = "c5a7931d47227a7210767ed196124f10a129c3cd00cfb0e046e8b9fbf46f051a"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/g1.mcfunction"
-hash = "91ac1438f85e8fc04a3a30f64683c1f74c6fee6e16bec42518f68e5e85a744ff"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/g2.mcfunction"
-hash = "b877b52083700421f8ae61a5d9d43bde2f8123d62d4899f2f2da5b411d1aea40"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/g3.mcfunction"
-hash = "a3f8eeb025b9c846ac42a6be2381c63c364853d7c4e9246f1e19901f9a5fcc07"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/h1.mcfunction"
-hash = "d16e9242b9355dbb3d878bc121a20c604fb246a90c8d3b283052168dee3d4eb3"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/k1.mcfunction"
-hash = "3d870e0991fa79108b3f7538f018195e4104985d3ccb946214b737bd9622429c"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/k2.mcfunction"
-hash = "fe2a63a0fb930efd80fbdf103bcffaa7dfd975be2f6f777f2ad603ce1be5865b"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/l1.mcfunction"
-hash = "83c716b39c97287e9dac9beb440ee4a65857cbdb45eaf3f386ca8a1d870e4b4d"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/lamps.mcfunction"
-hash = "528ae5ca1c5f6527921006348379f32c6e11fcc823da22f3f14b072dcffdb0c1"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/o1.mcfunction"
-hash = "cfa8bafe0eeb28a3f97713348119f6d36f185b322cfa58cf4c90c99b497d1fe2"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/o2.mcfunction"
-hash = "b084af08d817e8dead4ef66234200167a9d2219f54ed0a45c589de93785b1774"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/o3.mcfunction"
-hash = "4c0bb991c10f56640c3f9276c9c8b2d5c8c4a27d1c78c91d1c3e5410f6327790"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/overgrowth.mcfunction"
-hash = "2eae5704bac65546dfb647ff27be5daf1a58e0892ece0c1c655289195be64769"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q1.mcfunction"
-hash = "852566f1400d5d357e207dc6d888df1d6044a978770d8bdeecee61511dab039e"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q2.mcfunction"
-hash = "f252ed4b2ac977a52ee0ebf019d5df89ff9752784645244812fcdf4f246dc850"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q3.mcfunction"
-hash = "3932ea41d406ebc8d6ac2b5a6c3aa1c412c736bb35bc012dd1a24b6de2dd1027"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q4.mcfunction"
-hash = "24b12485dbb11a1d9d69901b22e373fcf88365db181509fca6e04b4e2e772b39"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q5.mcfunction"
-hash = "02103b77dc7af2c9e1f23b7e4b48d9ff02b82c44bb0760256bafc5b5051241ae"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q6.mcfunction"
-hash = "c987588aea9cd7b4b70311a6aed63085c5bb2618710ac844d5f19f293dbb4f4b"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q7.mcfunction"
-hash = "f44ed5adc59954c227c864e412a7d6c7187ceb4793eb58b9d8a85e200e9ec21c"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/q8.mcfunction"
-hash = "28bf3bc16bbc29d0f68d8dc2ed67b56d203414e008c91cb50f3ef1db79bd94f6"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/r1.mcfunction"
-hash = "1f88bc544902136c615e171810f8de3262e359e0e2d8a409c5fa10cdf463ba22"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/r2.mcfunction"
-hash = "1c257d240dab548f19a5c519f701058eab4c5851cdb1b10f931e5e7f97f722f2"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/r3.mcfunction"
-hash = "171fd5ad8f40b4dc3e12b1dd0f707d7d83e5fe486c7df20cc9b9437e7af3a442"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/r4.mcfunction"
-hash = "536c7169a2e417e74ec35ad1a9211bd630c6bbbffa6f4c47830ecebba312634e"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/r5.mcfunction"
-hash = "1939944a2e0a87f3dbeb21f5dbe9915e540a796760dbc5fc1f77de76f0734b9d"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/s1.mcfunction"
-hash = "c6346ca0b5ceceb0824bbd0ede9b52c3c9a6023f73512e25d85575c2ea264d4a"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/site.mcfunction"
-hash = "72838ea15b0d2af767ee41a7b9547ff1a03f6ef810285b570af0b2cfc55e8518"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/u1.mcfunction"
-hash = "0fb3e5e010e9b92c41d167a1b9f04d2d9a3a23de71b50136c279e7715ad93fc7"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/u2.mcfunction"
-hash = "f08a07c6eceaccfa7cc5d5096cbc0d8ebe2f5ac39a5c9938f74557bc21797206"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/u3.mcfunction"
-hash = "e7b1d11612f00b0ee405ef9b60878feab73c073a8800824d4dcb01203fb489c5"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/u4.mcfunction"
-hash = "710c1af59250447145ebe2a02ca0854119fd3dfdd53a69e56ac23d680f8fabb5"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/v1.mcfunction"
-hash = "11136e9f205776ee729cdf91c5b26512ef3344b6ab317ec86eafc1b741154995"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/v2.mcfunction"
-hash = "86acffdf31d76dd745afdc3fee0404899504ff368f51d19a63dfa4e1537032b4"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/w1.mcfunction"
-hash = "4cc04433512d65f568d24957a3f5105d6a107679ef851c866e6ad37120c8c5e2"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/w2.mcfunction"
-hash = "f78a0e2bcc518f296f19d99a55211fac14802495ce9216373a08b8d8ffb22488"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/markhett/data/markhett/function/structure/y1.mcfunction"
-hash = "95a91a225e3e936fe5ae5fbccd965b32d0d0b90006eeb3227132c2b37f299705"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_elevator/pack.mcmeta"
-hash = "999ced955868bdbd9fce4836f73e9b729e2a9559a1c94053ff2bee957f3636c8"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_elevator/data/minecraft/tags/function/load.json"
-hash = "0cd298fe406e44f4e1170295aafb3e24df138c45d425d8d7071af3785ca79742"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_elevator/data/rift_city_elevator/function/load.mcfunction"
-hash = "257f113f5fced4e6bf69a302327f559012850d990f961ddc88f2e966ae1e4b37"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_lift/pack.mcmeta"
-hash = "b95843d04a6e404bf24cc51409db16db09bcdc86ffb7ef7d35976c9722113f53"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_lift/data/minecraft/tags/function/load.json"
-hash = "48fd94793482f1df78040811aac184ea5f68f0aded9beee5f4b4e680f93bea88"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_lift/data/rift_city_lift/function/build.mcfunction"
-hash = "3eaf434f14bfe35ea72586ce853c3f242689d56a7f28b39835091840661240f6"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_lift/data/rift_city_lift/function/load.mcfunction"
-hash = "28ca1c22a3efead8c00c8188a793f7839adb606c545e1895adae37ec72603f0b"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_lift/data/rift_city_lift/function/prepare.mcfunction"
-hash = "1e61b9f2922294b329f31413a8091eb5af17d888606a25106e76f52114ffc5d0"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_lift/data/rift_city_lift/function/release.mcfunction"
-hash = "9e622a53138648ea46927bbd6dd9eae565f808134e8b1e929872dcdc2131efd0"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_towers/pack.mcmeta"
-hash = "28724d785729f4b0324fc5fd95035eed1138b78677d5dbd337260556fe0d8a39"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_towers/data/minecraft/tags/function/load.json"
-hash = "bd617634cb96d91f70c49d4b6aa3bb2f540a33d5e77cfb29395cbd513514ba5d"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_towers/data/rift_city_towers/function/build.mcfunction"
-hash = "ce785aa51ea36883f75c0c008ff18a77d3589d775eef4f57eed1052349d6c8da"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_towers/data/rift_city_towers/function/load.mcfunction"
-hash = "763943d77728cef3542131c756a735700b12a1e6b34b003c71a1f3ef1febd07d"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/datapacks/rift_city_towers/data/rift_city_towers/function/prepare.mcfunction"
-hash = "deec13019b2d1c8a8ec99c8aa4b3a6a8a8553d6871bf5a071d6a5495340f0d18"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/DIM-1/data/raids.dat"
-hash = "f902510c3e7a8d064015909dc155e0f80aee18b7b62306a8eaf0782fe7a73982"
-preserve = true
-
-[[files]]
-file = "saves/Markhett/DIM1/data/raids_end.dat"
 hash = "f902510c3e7a8d064015909dc155e0f80aee18b7b62306a8eaf0782fe7a73982"
 preserve = true
 
@@ -821,11 +821,6 @@ hash = "1fbabaade3813c83d5dfa77903894e237b8672db9742d3a99588bf5efb497a59"
 preserve = true
 
 [[files]]
-file = "saves/Markhett/poi/r.0.0.mca"
-hash = "2f4a81e51db63b7c2f3728089ba231a566e5a958833576912a8eecb4bb871e2b"
-preserve = true
-
-[[files]]
 file = "saves/Markhett/region/r.-1.-1.mca"
 hash = "f9944bc94d888eac0bb198e1197ba07da29df40f6b9e3ac71ce5e36b405e8bbd"
 preserve = true
@@ -843,4 +838,9 @@ preserve = true
 [[files]]
 file = "saves/Markhett/region/r.0.0.mca"
 hash = "e52d80f05a7eab4f20da2831c375141f22c3609e48604a9253b1a7e0c67332a3"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/DIM1/data/raids_end.dat"
+hash = "f902510c3e7a8d064015909dc155e0f80aee18b7b62306a8eaf0782fe7a73982"
 preserve = true
