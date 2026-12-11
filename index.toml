@@ -147,7 +147,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "8fde26cc7949f19a81725e6c44ebb84893edf27029f9201623127575a4c2e1c3"
+hash = "40310293b04023da5f848d79a65ffae07c4bad5d9b7ab08c4c552523bc60b6ba"
 metafile = true
 
 [[files]]
@@ -713,6 +713,46 @@ preserve = true
 [[files]]
 file = "saves/Markhett/datapacks/rift_city_district/data/minecraft/tags/function/tick.json"
 hash = "f450ed95c174512b4c19f4606ad36d8037ccec4e9487bbb6cca7fa4a5bfe8683"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bunker/pack.mcmeta"
+hash = "66f53a974d972439717c9ed4d2c7dbfb36d102e3fbb4df712bce0eab5decafe1"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bunker/data/rift_city_bunker/function/build.mcfunction"
+hash = "0542943afe38d4d4a1f0107663bb8fd972c34e1a896b46108391494c33dfbcac"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bunker/data/rift_city_bunker/function/done.mcfunction"
+hash = "e97b73611e4cfcd0d14cbe492f92a3b06cbeb61d555f119d6ca566752f0d5ba9"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bunker/data/rift_city_bunker/function/finish.mcfunction"
+hash = "d20b1c8cb4eb13f3a9b71eb5fda0f7a6c016faa695686ac834e278ebb0a026ba"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bunker/data/rift_city_bunker/function/load.mcfunction"
+hash = "461b6352f4b7c1443cd1f8ebfc9738fb48016491ce1d885d0fca01fa0f6b269a"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bunker/data/rift_city_bunker/function/loop.mcfunction"
+hash = "a9b741ff17ee39d17ac5d369792b06799860835c8cbaefaab0333abacb9d039a"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bunker/data/rift_city_bunker/function/start.mcfunction"
+hash = "6ae3bcc0ad6c468d5be85de8e71c4b5fbd3f7d0f92da3662e9ad7ed18310db88"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bunker/data/minecraft/tags/function/load.json"
+hash = "1438ba4e0083ba2d7b2f6aa64b8b24dea7b0fb5485febb71eeb45491327b613e"
 preserve = true
 
 [[files]]
