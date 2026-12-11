@@ -182,7 +182,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "601161c77aa60b45f6efade4c2d25475cffff84095737bb1487c129a59fa34ae"
+hash = "b6062a6fd9433b37e0a49b77e6589092e68937012f5b5e050dd16fc01a7ec43f"
 metafile = true
 
 [[files]]
@@ -1108,6 +1108,51 @@ preserve = true
 [[files]]
 file = "saves/Markhett/datapacks/rift_city_power/data/minecraft/tags/function/load.json"
 hash = "1091b571fe06231abeeeac63fdf0f0ab04c4d80a5a6045cbebcddad212d0ff75"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_refit/pack.mcmeta"
+hash = "c1950e16cc5d3c52069ffa2781ef4c9f5d043920a0d23bd4b941ce3c736a1754"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_refit/data/rift_city_refit/function/cannons.mcfunction"
+hash = "66038aa9680eeed523c572a75bdf40ef8c3eabc63dd999f26d217d6e92c2875c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_refit/data/rift_city_refit/function/coop.mcfunction"
+hash = "754f3885764ba73db96c1e0d3d485b3095a86dfaf6f0a0018be9b6140e9a2d24"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_refit/data/rift_city_refit/function/done.mcfunction"
+hash = "d72f6302361a6f127c87064d89e491b8e31452e8731424f15c6a6c6625cb2388"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_refit/data/rift_city_refit/function/load.mcfunction"
+hash = "502f6d84c773960c245fdfc1d1bf19825b1267073edb50dc90bf7bbcbf6ca571"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_refit/data/rift_city_refit/function/loop.mcfunction"
+hash = "b5744140a5f0c0773f9d1f03f909af6e4d8d8ade94d20f68e3907961b9a5de5e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_refit/data/rift_city_refit/function/ranch.mcfunction"
+hash = "74c20197c0f93f3159adf8417e1ff8f8557aeb8fd66075a60d7545e4ef721047"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_refit/data/rift_city_refit/function/start.mcfunction"
+hash = "a2e783167f62dbe607c515705e821eed0c963a93fca40d77d7e0554e6d78ecc3"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_refit/data/minecraft/tags/function/load.json"
+hash = "a145622f0c2f5f385d5f426416158bcce0c2ef21660b74a601f1a7424f9b0b56"
 preserve = true
 
 [[files]]
