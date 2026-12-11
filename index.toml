@@ -6,6 +6,11 @@ hash = "5b69abd3403835a5414fe7567831ec78aa6b35aaa35a146119a862879cc6bebe"
 metafile = true
 
 [[files]]
+file = "mods/aeroworks.pw.toml"
+hash = "dc53e73c2e5224c196aadd8781d018b597f80af2d1490f53760b760fdaf8f349"
+metafile = true
+
+[[files]]
 file = "mods/almanac.pw.toml"
 hash = "0a97ad9e1cab1b266ad0f8046d0ba505eb7dd8a95acf110d158cdc0d1dc9d28e"
 metafile = true
@@ -36,6 +41,11 @@ hash = "15d3f7d2fb4e0f07d665e7ff9a22210a6ad3455ca405e2df3703bc0718d1dc01"
 metafile = true
 
 [[files]]
+file = "mods/copycats.pw.toml"
+hash = "750b725270f4fecb9518bd7570a68caa201533758a8f8f1febcddf22fd58deaa"
+metafile = true
+
+[[files]]
 file = "mods/corpse.pw.toml"
 hash = "09fc698b77c18a5817a77320bca275f38d0520fab052bd33ff3d40f3ce84c9e9"
 metafile = true
@@ -51,6 +61,16 @@ hash = "9ce21cd6e7d06fb9b84ef077e00249b10b6714a52c27a41d925ce863391b9e03"
 metafile = true
 
 [[files]]
+file = "mods/createdieselgenerators.pw.toml"
+hash = "430644a63bf3e828b9d0bfc2278c51b3f52ba53ba2d1a94e6ecf0ab4cc8e6bb9"
+metafile = true
+
+[[files]]
+file = "mods/createencased.pw.toml"
+hash = "1c9f211c18c789d3d3bd93c1aca3d81daf02a2ef1a879ca05c68ce3bae7c1b19"
+metafile = true
+
+[[files]]
 file = "mods/cristellib.pw.toml"
 hash = "e96619b600ed9115e418d6de3f08d36ac4f15051306108877016e92471a3af66"
 metafile = true
@@ -58,6 +78,11 @@ metafile = true
 [[files]]
 file = "mods/curios.pw.toml"
 hash = "2cc190d77e1f3f9f778dd7f4ddfe8c27cd649d6d655b71b65e5cbd30e3f2a136"
+metafile = true
+
+[[files]]
+file = "mods/dndesires.pw.toml"
+hash = "73c8ea2df6042e4eb8811ee02c7ec2545fd1c423ebad32be30d13f2c4bdfb8cc"
 metafile = true
 
 [[files]]
@@ -86,6 +111,11 @@ hash = "99f044a1fd39009aac4116914a1a273cd5cd657316ae65a5b0e33e377d3ff0a3"
 metafile = true
 
 [[files]]
+file = "mods/gadgetsandgizmos.pw.toml"
+hash = "a5c0373e6a0d0caff27709b67cf6ae4c381dad9fe4582f2c481063f5242a63db"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "3d85ad1cb7b49b42197ebc56bc2352df429909c9ae8753d0fcbb465eed5f4fd5"
 metafile = true
@@ -93,6 +123,11 @@ metafile = true
 [[files]]
 file = "mods/glitchcore.pw.toml"
 hash = "79adbb4965e1fc458cd67d998372a4269b0c437d2628a0e806d3945c395e2d19"
+metafile = true
+
+[[files]]
+file = "mods/hotstuff.pw.toml"
+hash = "cfcc893716d24c23faf9e3381433c6eb97fa2a3d940dd1c485f15651b13132fc"
 metafile = true
 
 [[files]]
@@ -147,7 +182,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "5986d31d0d0e39995bf4624b71718fe4f063661ea1c068c47a92bccbf042231c"
+hash = "601161c77aa60b45f6efade4c2d25475cffff84095737bb1487c129a59fa34ae"
 metafile = true
 
 [[files]]
@@ -168,6 +203,16 @@ metafile = true
 [[files]]
 file = "mods/sharedworld.pw.toml"
 hash = "d83049c70a6b7186da13268c851d1658cb586618de84bb03a6c00d2174d3939b"
+metafile = true
+
+[[files]]
+file = "mods/simcopycats.pw.toml"
+hash = "534fa075d1d688875d592d7b9574029b6fbc9800454034b6c60270e34b329592"
+metafile = true
+
+[[files]]
+file = "mods/simulatedextra.pw.toml"
+hash = "a4f2faaa1a9d6a92266c211731742b50237bb12034542f516a997ef2537acabf"
 metafile = true
 
 [[files]]
@@ -1273,6 +1318,51 @@ preserve = true
 [[files]]
 file = "saves/Markhett/datapacks/rift_city_elevator/data/rift_city_elevator/function/load.mcfunction"
 hash = "99b1d86a62b55319c165ca9568153217dc8c7ce65337b8ef4272ca3f2f73d4ee"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_vehicles/pack.mcmeta"
+hash = "306b738382d5094d8b0f8969324cf35a439019e1216070d50a041458dc57c475"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_vehicles/data/minecraft/tags/function/load.json"
+hash = "dc3ad18e2bc0a0e0bfe3b228ea8059fc7d517c0f4e0b16b01957630c2bf652ed"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_vehicles/data/rift_city_vehicles/structure/bike.nbt"
+hash = "6c7e9cd367e29d234fb0c7b9bb00a9fe0935a6fd8bdaf3026613834203d3ca2e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_vehicles/data/rift_city_vehicles/structure/heli.nbt"
+hash = "2f20f47780bba602146146854dac4bcec41d1050e7cf70b6c8f9d73bda0b7036"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_vehicles/data/rift_city_vehicles/function/build.mcfunction"
+hash = "856d15dc69316a7d5ee7048c261cc15ef70cc6c15b97478ccbd939126b84a89c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_vehicles/data/rift_city_vehicles/function/done.mcfunction"
+hash = "bdb1f5d0772dc0a49440aaf794c8c6ad7ccf10f3b8e05435abd65830b2971a04"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_vehicles/data/rift_city_vehicles/function/load.mcfunction"
+hash = "78934f0b6692a61c14a4d94aeb522dcb0faf8e426fe2030bac851b6b1b22eeb2"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_vehicles/data/rift_city_vehicles/function/loop.mcfunction"
+hash = "b2daf6a2c2a03aca2f3137e694476d55aed5f414ec2a84155d0dcd69264c4c0f"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_vehicles/data/rift_city_vehicles/function/start.mcfunction"
+hash = "08a40d62595b171fcdfe2c04777a6755fcdea14388bd4caeda50eef57b92e221"
 preserve = true
 
 [[files]]

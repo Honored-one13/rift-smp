@@ -1,0 +1,7 @@
+place template rift_city_vehicles:heli 141 65 68
+setblock 143 65 68 air
+setblock 143 65 68 barrel[facing=up,open=false]{CustomName:'"Helicopter fuel"',Items:[{Slot:0b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:1b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:2b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:3b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:4b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:5b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:6b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:7b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:8b,id:"createdieselgenerators:diesel_bucket",count:1}]}
+place template rift_city_vehicles:bike 170 -12 124 counterclockwise_90
+setblock 174 -12 127 air
+setblock 174 -12 127 barrel[facing=up,open=false]{CustomName:'"Bike fuel"',Items:[{Slot:0b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:1b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:2b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:3b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:4b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:5b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:6b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:7b,id:"createdieselgenerators:diesel_bucket",count:1},{Slot:8b,id:"createdieselgenerators:diesel_bucket",count:1}]}
+function rift_city_vehicles:done
