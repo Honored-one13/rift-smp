@@ -147,7 +147,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "40310293b04023da5f848d79a65ffae07c4bad5d9b7ab08c4c552523bc60b6ba"
+hash = "5986d31d0d0e39995bf4624b71718fe4f063661ea1c068c47a92bccbf042231c"
 metafile = true
 
 [[files]]
@@ -938,6 +938,131 @@ preserve = true
 [[files]]
 file = "saves/Markhett/datapacks/rift_city_machines/data/rift_city_button/function/tick.mcfunction"
 hash = "ce20f2c0905636f17122b1d6af7e741054a25d34d76767acb2c1dd1c8bf3b7a2"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/pack.mcmeta"
+hash = "19edd7b79faf27ced894d5636059f5adb26f56b48bf04f15bbcb5c109e69e3ab"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/belt_a.mcfunction"
+hash = "be04ea58837073702b1c4549bb3643c49ec79b0dcd9ee2605f091167989ad5dc"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/belt_b.mcfunction"
+hash = "5f249e737e28756c5b6b2d3d884814edb4f63ba534d414169211a194a923a557"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/belt_c.mcfunction"
+hash = "431bde0b323f5bc6c74b30a9cbed9cfa405b33624f84926f1046a867653c595e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/belt_r.mcfunction"
+hash = "966eb835617de205ec5d6f05b4beec688feee92a9369250fe2ece5b879a8f7a2"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/bunker_door.mcfunction"
+hash = "9758c739cb6d69fcab53e8001250a92f30e5e05d992d9f311dc7f440b396baa6"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/bunker_hatch.mcfunction"
+hash = "dc3c07eb82969a349361b82e9434eb5ebaa29341cc9c74e4762cf8e429a87634"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/done.mcfunction"
+hash = "6d52f4c87f44dbf00e19e2efc941ef190954e8725ddae7b3005752d16c3c711f"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/elevator.mcfunction"
+hash = "e98a99109a5f653ad3778ec04de360acef19981f198af42d2745b13eccd08e2f"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/field_152_72.mcfunction"
+hash = "db8f72d0bde57121c919c587d3246fcc611ca9aa4e2d18a4ed35795fb1c2ffec"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/field_152_90.mcfunction"
+hash = "f0e6b60a565325859bacd5e136712f69b4b362354bc6dad7c6a9258050bb1565"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/field_172_72.mcfunction"
+hash = "e789effa8d4348b12e659c1dcb5d56d845669e88065c7608f27e5d330f67133c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/load.mcfunction"
+hash = "4dc506d770704c1ea0e5ea4535441b4e80184c64ac6f232eb6ea1fc34dc90bac"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/loop.mcfunction"
+hash = "c96b2bd270460995e4443b393f0f12656d977d77aeeb840510241dcb7658da85"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/millstone.mcfunction"
+hash = "2237e893f7396cf653c5e1b79adc21d4200adb9fb8898446b71a53c1528bf39c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/n.mcfunction"
+hash = "ae63dc523ee1810ff7d46f33ff7d6963416fbbc6a65916e13e17bb1d82bba143"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/ranch.mcfunction"
+hash = "ed0729320e18aaae866d3c54671cca28505f1499a13d4b4b8b2a637b4f9c760d"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/s.mcfunction"
+hash = "eaf9d839344262ca5501a235c43f8e7dd52a0f9de2c365cc812384aa6f0205b5"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/start.mcfunction"
+hash = "974286fb7eac1ebc842cf182c6c1d0f34b16f2bbb564975aa8df89d724a6a6ff"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/t1.mcfunction"
+hash = "a0af33c456c3ef12b6e8b3dd71b065acc85e15e0655b993f5dcb5287a272b8bb"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/t2.mcfunction"
+hash = "ccaa6f64429dc715f49a252d4cb4b14aa8303ac1f02c3541466ebac80a57942c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/t3.mcfunction"
+hash = "2ae9827c23e3ef70f4c10bab4b491645ff7af85d64b44f806bc6e1861f1d0ee1"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/t4.mcfunction"
+hash = "fed9243f15dd4ad5a644619155135286561dcbcec675d4c578f01494b6e0db0c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/rift_city_power/function/vault.mcfunction"
+hash = "108f4447ae9b28a2ce8bb33cf938c34fd61ea1e06ae137f03f8f253517aa1e28"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_power/data/minecraft/tags/function/load.json"
+hash = "1091b571fe06231abeeeac63fdf0f0ab04c4d80a5a6045cbebcddad212d0ff75"
 preserve = true
 
 [[files]]
