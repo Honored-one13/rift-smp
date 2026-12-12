@@ -1,0 +1,21 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "type": "fluid_tag",
+      "fluid_tag": "c:plantoil",
+      "amount": 500
+    },
+    {
+      "type": "fluid_tag",
+      "fluid_tag": "c:ethanol",
+      "amount": 500
+    }
+  ],
+  "results": [
+    {
+      "id": "createdieselgenerators:biodiesel",
+      "amount": 1000
+    }
+  ]
+}

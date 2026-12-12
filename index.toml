@@ -182,7 +182,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "0bf64483312c0bcc0830787886b057971c729a39ab976770240573b152885a6e"
+hash = "e4aac3bfdd459d4af08d30d8e6e8105c8bcef79438445ae0f07cb23c65f4aaa9"
 metafile = true
 
 [[files]]
@@ -1338,6 +1338,66 @@ preserve = true
 [[files]]
 file = "saves/Markhett/datapacks/rift_city_lift/data/minecraft/tags/function/load.json"
 hash = "df61a84fce1ff1eaea9662fbbe3686994fcb78269f689e3078a0024a90c576b0"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuel5x/pack.mcmeta"
+hash = "fc886c8dbe5725fa88ad264ac754281f06179f24cb44834401f3b456b7862be1"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuel5x/data/createdieselgenerators/recipe/bulk_fermenting/fermentable.json"
+hash = "1ba982e1e0f1fcacc0ad4cea9b390908fca9d1dd83eacb9a77dfff2289bb1ea6"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuel5x/data/createdieselgenerators/recipe/mixing/biodiesel.json"
+hash = "4881113e99549a239a809160d60dda83507a1a22aee3d18cac0a448e9c3dd838"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuel5x/data/createdieselgenerators/recipe/compacting/plant_oil.json"
+hash = "61e81823b693e3cdf468d682df568e3340e9e760cd36f21d6d87999cacd0d4c4"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuel5x/data/createdieselgenerators/recipe/basin_fermenting/fermentable.json"
+hash = "f9abedbcae641c5c88d6a50de33cd435fb47b37b1af7e4ef9b95280dfb999e72"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_access/pack.mcmeta"
+hash = "f726c05821b1602354bd2209db5f492122e0bb64b7ac11b47512f021d289d9c9"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_access/data/rift_city_access/function/build.mcfunction"
+hash = "bdb554776157c1a9036a3aaff8187fef2f980aac9da6cb3787278304d6329d8f"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_access/data/rift_city_access/function/done.mcfunction"
+hash = "986b0a65531a10389cb527408f52cee4709c5d7e6ce7574cfaf42ebdc7188df6"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_access/data/rift_city_access/function/load.mcfunction"
+hash = "8456a8fa10ca11730848876c213034f6518da0b8458f0892cd760557be4951df"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_access/data/rift_city_access/function/loop.mcfunction"
+hash = "1151c6fbb5b640e195cc9d85272f389ef5e3819dc43cce617ce413cb65fdb58c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_access/data/rift_city_access/function/start.mcfunction"
+hash = "c154be5e5b0376f2197ed652c864af8e0f0363b43767f7e94fe3aff191336ea1"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_access/data/minecraft/tags/function/load.json"
+hash = "bab2e7c8369c46aa73f4f62a9284cb6b5087e74aa9fa788c6a45084e618e82d7"
 preserve = true
 
 [[files]]
