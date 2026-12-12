@@ -182,7 +182,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "203bca27914c7ff5b700a4874c0a9d6534565dd23d4172d8ea6e8b630ce9ef08"
+hash = "0bf64483312c0bcc0830787886b057971c729a39ab976770240573b152885a6e"
 metafile = true
 
 [[files]]
@@ -1738,6 +1738,106 @@ preserve = true
 [[files]]
 file = "saves/Markhett/datapacks/rift_city_fuelworks/data/rift_city_fuelworks/function/works.mcfunction"
 hash = "bad6afc2cf99854c237f222f38a653bb2cef209d395dbf98506232ad00ee3359"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/pack.mcmeta"
+hash = "66e416280941eb353c28767c70abcffdecadc41076ab2bfd6387dc8222314320"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/minecraft/tags/function/load.json"
+hash = "f5267a0bc135f6d55ebf2bab44e0935b03e256ff2963b5c4c854520c932db9a0"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/structure/bike.nbt"
+hash = "3e1deaa2a444dfd24e764f2ee4cb345c31340cfcfd5cfc6645f90b6f7350b749"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/assemble.mcfunction"
+hash = "69135ffb9efb1c55068d612f9e55ed2aabf322ef6628ceba0fa3d575352a6dd4"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/assemble_e.mcfunction"
+hash = "7fcb9815dd83c80f14fdffae0c8bd8292d778049f56a3292c3d0ecf217e113e0"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/assemble_n.mcfunction"
+hash = "a08dd6725896ac2072e02bfdc78ae8740cb14fb9f53889b602d334f9f50eb79e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/assemble_s.mcfunction"
+hash = "a08dd6725896ac2072e02bfdc78ae8740cb14fb9f53889b602d334f9f50eb79e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/assemble_w.mcfunction"
+hash = "7fcb9815dd83c80f14fdffae0c8bd8292d778049f56a3292c3d0ecf217e113e0"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/done.mcfunction"
+hash = "75af739767f5156044c51b41da139c2011436b9b3f53da5fad2587ee2dd40189"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/load.mcfunction"
+hash = "c2ac1ffd672674be9b320137569d8899b1dc134c13277154793349e4ba659001"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/loaders.mcfunction"
+hash = "d27b5bc89f2645c0982697f7c87f1107cfe99b999e72759f7fa548e2416ab169"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/loop.mcfunction"
+hash = "2f2ba85ee6b32ae990018d2dc0e6acd44fc43d2923d6ba3326c5c64474ade756"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/place.mcfunction"
+hash = "3776e6e2957b22d10408318a8d8e4791944e30f749f94075e7301e1de1878df7"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/spawn.mcfunction"
+hash = "a8ff68ecff51644bc2d7ac21a1dbbd372dde2e2ac36a16a0460a06af4684ef46"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/spawn_assemble.mcfunction"
+hash = "92af8ef324b2be33987b31c723eba0c023a551098eac8724939fe26402fa3097"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/spawn_e.mcfunction"
+hash = "2dbcaab795c65fb642d6f7a7a8dd53167df34c9c5f4adcbfb90536d7119a18e5"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/spawn_n.mcfunction"
+hash = "31ca6bfb0602b7a7dd09a0636e58a704ca45044659f9612e87ec34e1a75b56a3"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/spawn_s.mcfunction"
+hash = "a0c24219059167b48d6eb7b701c987bc402eb9f71485b73f88f8f60dacb314ac"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/spawn_w.mcfunction"
+hash = "a3f5b3cc8c0a74e046d52401a2a3bb98206a8f108dc00713c14c8f5b209e0c95"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_bikes/data/rift_city_bikes/function/start.mcfunction"
+hash = "2afc79d48fb04d35c233b81fc43ee62f5e8731048af59020d81bb9fb7764be0d"
 preserve = true
 
 [[files]]
