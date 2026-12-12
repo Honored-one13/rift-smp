@@ -128,9 +128,9 @@ setblock 166 -10 116 spruce_wall_sign[facing=east,waterlogged=false]{front_text:
 execute if block 178 1 100 lever run setblock 178 1 100 air
 execute if block 177 1 100 observer run setblock 177 1 100 stone
 execute if block 176 1 100 create:redstone_link run setblock 176 1 100 barrel[facing=up,open=false]
-execute if block 119 1 48 air run setblock 119 1 48 stone_bricks
-execute unless block 119 2 48 #minecraft:buttons unless block 119 1 49 #minecraft:buttons unless block 118 1 48 #minecraft:buttons unless block 120 1 48 #minecraft:buttons if block 119 2 48 air run setblock 119 2 48 stone_button[face=floor,facing=south]
-execute unless block 119 1 47 create:redstone_link run setblock 119 1 47 create:redstone_link[facing=north,receiver=false,powered=false]{FrequencyFirst:{id:"minecraft:stone_bricks",count:1},FrequencyLast:{id:"minecraft:spruce_log",count:1}}
+execute if block 119 2 48 #minecraft:buttons if block 119 1 49 air run setblock 119 2 48 air
+execute if block 119 1 48 stone_bricks unless block 119 2 48 #minecraft:buttons unless block 119 1 49 #minecraft:buttons unless block 118 1 48 #minecraft:buttons unless block 120 1 48 #minecraft:buttons if block 119 1 49 air run setblock 119 1 49 stone_button[face=wall,facing=south,powered=false]
+execute if block 119 1 48 stone_bricks unless block 119 1 47 create:redstone_link run setblock 119 1 47 create:redstone_link[facing=north,receiver=false,powered=false]{FrequencyFirst:{id:"minecraft:stone_bricks",count:1},FrequencyLast:{id:"minecraft:spruce_log",count:1}}
 execute unless block 116 -25 53 #minecraft:buttons if block 116 -25 53 air run setblock 116 -25 53 stone_button[face=floor,facing=north,powered=false]
 fill 119 -18 67 123 -1 71 stone_bricks
 fill 120 -19 68 122 0 70 air
@@ -141,12 +141,10 @@ setblock 123 -9 69 sea_lantern
 setblock 119 -3 69 sea_lantern
 setblock 123 -3 69 sea_lantern
 fill 120 -26 68 122 -20 70 air
-setblock 119 1 69 chiseled_stone_bricks
-setblock 119 2 69 stone_button[face=floor,facing=east,powered=false]
-setblock 119 0 69 create:redstone_link[facing=down,receiver=false,powered=false]{FrequencyFirst:{id:"minecraft:stone_bricks",count:1},FrequencyLast:{id:"minecraft:dark_oak_log",count:1}}
-setblock 119 -26 69 chiseled_stone_bricks
-setblock 119 -25 69 stone_button[face=floor,facing=east,powered=false]
-setblock 119 -27 69 create:redstone_link[facing=down,receiver=false,powered=false]{FrequencyFirst:{id:"minecraft:stone_bricks",count:1},FrequencyLast:{id:"minecraft:dark_oak_log",count:1}}
+setblock 119 0 67 create:redstone_link[facing=down,receiver=false,powered=false]{FrequencyFirst:{id:"minecraft:stone_bricks",count:1},FrequencyLast:{id:"minecraft:dark_oak_log",count:1}}
+setblock 119 -28 69 create:redstone_link[facing=down,receiver=false,powered=false]{FrequencyFirst:{id:"minecraft:stone_bricks",count:1},FrequencyLast:{id:"minecraft:dark_oak_log",count:1}}
+execute if block 119 1 68 air run setblock 119 1 68 stone_button[face=wall,facing=south,powered=false]
+execute if block 119 -26 69 air run setblock 119 -26 69 stone_button[face=floor,facing=east,powered=false]
 fill 121 -56 69 121 -30 69 create:piston_extension_pole[facing=up]
 setblock 121 -29 69 create:sticky_mechanical_piston[facing=up,state=retracted,axis_along_first=true]
 fill 120 -28 68 122 -28 70 create:linear_chassis[axis=y,sticky_top=true,sticky_bottom=false]{ScrollValue:1}
