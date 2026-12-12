@@ -182,7 +182,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "b6062a6fd9433b37e0a49b77e6589092e68937012f5b5e050dd16fc01a7ec43f"
+hash = "967ded44777b46995e374183bd621828b1fe2d5ccaaea847a15c24597c40b3bb"
 metafile = true
 
 [[files]]
@@ -1608,6 +1608,66 @@ preserve = true
 [[files]]
 file = "saves/Markhett/datapacks/rift_city_cannons/data/rift_city_cannons/function/tick.mcfunction"
 hash = "9f1e43efdcea85bf5abec80bae2a380a15896b444903493d08801ccff0e5e403"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuelworks/pack.mcmeta"
+hash = "d72d7d9b4d58586030699bde1a110c93cc06367718d71a37bd9093c65f05a9ed"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuelworks/data/minecraft/tags/function/load.json"
+hash = "19ab1b4e9324336af255bacce50fdf7172d2232e4ef94041289ba25d45370c38"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuelworks/data/rift_city_fuelworks/function/arms.mcfunction"
+hash = "6801e8c2d1082e546ee3d17a8f61a9da25cd6190b997e02d04c04c76f881362e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuelworks/data/rift_city_fuelworks/function/barn.mcfunction"
+hash = "fa47fb7b2469fcb0461c169586478e05303388e35218e8fe5326e70db92dfa86"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuelworks/data/rift_city_fuelworks/function/bike.mcfunction"
+hash = "3bb8660f20647a6ab77f3c398d94d23707bbadf2f6ad0fd1a3f1aa377b97706e"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuelworks/data/rift_city_fuelworks/function/cave.mcfunction"
+hash = "e77c632cb32dcd8b42c4f1243e102af2a472c0c61d3072e5f6ed09dff4eb3a21"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuelworks/data/rift_city_fuelworks/function/done.mcfunction"
+hash = "abec3fd61ff83beda67a85b907fccf1ec907969260ccc014527196c12104d923"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuelworks/data/rift_city_fuelworks/function/heli.mcfunction"
+hash = "ed153059f46aed5cacadbebe4abfc3fae738c1c9ae87a7d78303a165ecf4fc29"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuelworks/data/rift_city_fuelworks/function/load.mcfunction"
+hash = "34399201d7bd1e9dde657e983be623f5950e190226911da71b55f70d70db568c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuelworks/data/rift_city_fuelworks/function/loop.mcfunction"
+hash = "455c6ec05f6838735aa15592cd476d21b45e5f3dac3ee9c3ae68a94f1e1a97bb"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuelworks/data/rift_city_fuelworks/function/start.mcfunction"
+hash = "959848a45b0c717f0f4d0f2cada2dd1e02f715093129f98ffbfc66c82bd27d66"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_fuelworks/data/rift_city_fuelworks/function/works.mcfunction"
+hash = "bad6afc2cf99854c237f222f38a653bb2cef209d395dbf98506232ad00ee3359"
 preserve = true
 
 [[files]]
