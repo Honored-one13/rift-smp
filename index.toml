@@ -182,7 +182,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "eb6aafe66cdd0af35c95d8d8ca817de86a25d23465e77c4e1b6100d1522b698a"
+hash = "bc6dae5d127d883b7665a1fe6caf92284b78341e415516e270b518bb74f70618"
 metafile = true
 
 [[files]]
@@ -1413,6 +1413,26 @@ preserve = true
 [[files]]
 file = "saves/Markhett/datapacks/rift_city_elevator/data/rift_city_elevator/function/load.mcfunction"
 hash = "99b1d86a62b55319c165ca9568153217dc8c7ce65337b8ef4272ca3f2f73d4ee"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_rice/pack.mcmeta"
+hash = "fae980c27b8d8ca7fa2c0037f2bf46b9b2e8a235ff9f2c3974f1d881578e505c"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_rice/data/sereneseasons/tags/block/year_round_crops.json"
+hash = "9f4bf1c366606abb5f4f96073e6afa4cc1696553833f84a61e573e08d05d0c77"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_rice/data/sereneseasons/tags/item/year_round_crops.json"
+hash = "82a29f69eee23eeca4f53b9d57aa298e4f7106ed87c8428b7c8409ed8b3b488f"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_rice/data/farmersdelight/recipe/integration/create/milling/rice_panicle.json"
+hash = "8cf5e2699a96fc619e7854c2d7467b51681fe62a897be20036f6b4e3612414c2"
 preserve = true
 
 [[files]]
