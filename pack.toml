@@ -1,11 +1,11 @@
 name = "Rift SMP"
-version = "2.1.3-neoforge.118"
+version = "2.1.3-neoforge.119"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "59cb26b60fe6e8ac6348e9c0f6751a6fe587521e58b4f72f52195703306e8e22"
+hash = "dea79750835207287627ee00fc6c373d30bdfd7f4d9b553c7d2b2203e22943e5"
 
 [versions]
 minecraft = "1.21.1"
