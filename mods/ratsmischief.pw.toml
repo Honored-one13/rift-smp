@@ -1,8 +1,8 @@
 name = "RAT's Mischief"
-filename = "ratsmischief-2.1.3-neoforge.124.jar"
+filename = "ratsmischief-2.1.3-neoforge.125.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/Honored-one13/rift-smp/main/files/ratsmischief-2.1.3-neoforge.124.jar"
+url = "https://raw.githubusercontent.com/Honored-one13/rift-smp/main/files/ratsmischief-2.1.3-neoforge.125.jar"
 hash-format = "sha256"
-hash = "651dccc59a47a9098b87a118ddf356524a1f5ee722cb034b4c07115b2cb94f72"
+hash = "6ed8ead1a87c589d5a40ec25ba5e9370f4ba03913916f94e214d24caa5199f41"
