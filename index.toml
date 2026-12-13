@@ -182,7 +182,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "75f21ead6cb3356120cf72708f60a10dcd3b8ed97121bde87bdebfb4fd19d2b9"
+hash = "76b97ac7ce8c5a1e86578f9bb86bfc4c9fdb8315282941516f24bc6db1daf6d5"
 metafile = true
 
 [[files]]
@@ -1428,6 +1428,36 @@ preserve = true
 [[files]]
 file = "saves/Markhett/datapacks/rift_city_access/data/minecraft/tags/function/load.json"
 hash = "bab2e7c8369c46aa73f4f62a9284cb6b5087e74aa9fa788c6a45084e618e82d7"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_topbutton/pack.mcmeta"
+hash = "7be20629a3df33c336a1bd3984061c6a4ea40aa1c6d4cd31a54dabb8a8f5a2e9"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_topbutton/data/rift_city_topbutton/function/fix.mcfunction"
+hash = "8807b4aee0045a4929c8a7e0e1f696b8b43c45220fdffabcf2ddd965cfd44312"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_topbutton/data/rift_city_topbutton/function/fix2.mcfunction"
+hash = "2bcad51fa4c176ede8dfeea580fee783923d0c2f6a7f20c1a41e51f0a6c14cdb"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_topbutton/data/rift_city_topbutton/function/load.mcfunction"
+hash = "9abcd80f61482c8af1eb9ac34c9e6cc03bcd3177937abcb1a423f385e95e4d23"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_topbutton/data/rift_city_topbutton/function/loop.mcfunction"
+hash = "bcbb1ffa4a1b7ce0c80816f264f6366dfd18dc87f62c29f492760ac4bb700fb5"
+preserve = true
+
+[[files]]
+file = "saves/Markhett/datapacks/rift_city_topbutton/data/minecraft/tags/function/load.json"
+hash = "6e3bd9d9028142b424ca91f0b635719cf9bf7c048a525f9ee8780692b199a273"
 preserve = true
 
 [[files]]
