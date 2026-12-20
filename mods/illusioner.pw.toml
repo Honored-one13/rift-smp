@@ -1,0 +1,8 @@
+name = "The Illusioner"
+filename = "the-illusioner-1.5.2-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10332/394/the-illusioner-1.5.2-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "71c2934a17e0f3c38066fe93c431141850488d515b43763371d9f4454829a6a8888b25a5805be15ac5e465dfcf44e657631d20653b658001fe97ebb83f665a24"
