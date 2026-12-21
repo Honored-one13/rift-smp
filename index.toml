@@ -192,7 +192,7 @@ metafile = true
 
 [[files]]
 file = "mods/ratsmischief.pw.toml"
-hash = "d27dc7116a71e59381d2f3f2c24231aa446c2618629e815bd70232b960fd3c78"
+hash = "dd9f5d6942cc066fff994a47e1545dc18f62d8c71f8592d3399bc999c90af42d"
 metafile = true
 
 [[files]]
